@@ -15,7 +15,7 @@ public class JuegosInviernoApp {
         nora_cornell.inscribirse("Big Air");
         Equipo espanya = new Equipo("ESPAÑA");
 
-        espanya.inscribirDeportista("Olivia Smart", 1, 4, 1997);
+//        espanya.inscribirDeportista("Olivia Smart", 1, 4, 1997);
     }
 }
 //            espanya.inscribirDeportista(olivia_smart);
